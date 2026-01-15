@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPro - Premium Fitness Club</title>
+    <meta name="description"
+        content="Eng zamonaviy fitness markazi - professional murabbiylar, zamonaviy uskunalar va shaxsiy dasturlar">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="fitpro.png" alt="FitPro Logo" class="logo-image">
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="#services" class="nav-link">Xizmatlar</a></li>
+                    <li><a href="#trainers" class="nav-link">Murabbiylar</a></li>
+                    <li><a href="#pricing" class="nav-link">Narxlar</a></li>
+                    <li><a href="#contact" class="nav-link">Aloqa</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-secondary" id="loginBtn">Kirish</button>
+                    <button class="btn-primary" id="registerBtn">Ro'yxatdan o'tish</button>
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">O'zingizni</span><br>
+                        Yangi Darajaga<br>
+                        Ko'taring
+                    </h1>
+                    <p class="hero-description">
+                        Professional murabbiylar, zamonaviy uskunalar va shaxsiy dasturlar bilan maqsadlaringizga
+                        erishing
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary btn-large" id="startBtn">Boshlash</button>
+                        <button class="btn-outline btn-large" id="learnMoreBtn">Ko'proq ma'lumot</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">A'zolar</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Murabbiylar</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Yillik tajriba</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="hero-fitness.jpg" alt="Fitness Hero" id="heroImg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Bizning <span class="gradient-text">Xizmatlarimiz</span></h2>
+                <p class="section-description">Har bir maqsad uchun maxsus dasturlar va professional yondashuv</p>
+            </div>
+            <div class="services-grid">
+                <!-- Strength Training -->
+                <div class="service-card" data-service="strength">
+                    <div class="service-image" style="background-image: url('service-strength.jpg')"></div>
+                    <div class="service-content">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Kuch mashqlari</h3>
+                        <p class="service-description">Professional uskunalar va murabbiylar bilan mushak massasini
+                            oshiring</p>
+                       
+                        <div class="service-details">
+                            <div class="service-features">
+                                <h4>Xizmat imkoniyatlari:</h4>
+                                <ul>
+                                    <li>✓ Zamonaviy trenajyorlar va erkin og'irliklar</li>
+                                    <li>✓ Professional murabbiylar nazorati</li>
+                                    <li>✓ Shaxsiy mashg'ulot dasturi</li>
+                                    <li>✓ Natijalarni kuzatish tizimi</li>
+                                    <li>✓ Ozuqaviy qo'llab-quvvatlash</li>
+                                    <li>✓ Haftalik 5-6 kun mashg'ulot</li>
+                                </ul>
+                            </div>
+                            <div class="service-info">
+                                <p><strong>Mashg'ulot davomiyligi:</strong> 60-90 daqiqa</p>
+                                <p><strong>Guruh hajmi:</strong> 8-12 kishi</p>
+                                <p><strong>Daraja:</strong> Boshlang'ich, O'rta, Yuqori</p>
+                            </div>
+                        </div>
+                        <button class="btn-text service-toggle">Batafsil <span class="toggle-icon">→</span></button>
+                    </div>
+                </div>
+
+                <!-- Yoga & Pilates -->
+                <div class="service-card" data-service="yoga">
+                    <div class="service-image" style="background-image: url('service-yoga.jpg')"></div>
+                    <div class="service-content">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Yoga & Pilates</h3>
+                        <p class="service-description">Moslashuvchanlik, muvozanat va ichki tinchlikni rivojlantiring
+                        </p>
+                       
+                        <div class="service-details">
+                            <div class="service-features">
+                                <h4>Xizmat imkoniyatlari:</h4>
+                                <ul>
+                                    <li>✓ Hatha, Vinyasa va Ashtanga yoga</li>
+                                    <li>✓ Klassik va zamonaviy Pilates</li>
+                                    <li>✓ Meditatsiya va nafas mashqlari</li>
+                                    <li>✓ Maxsus yoga inventarlari</li>
+                                    <li>✓ Tinch va qulay muhit</li>
+                                    <li>✓ Kichik guruhlar (6-8 kishi)</li>
+                                </ul>
+                            </div>
+                            <div class="service-info">
+                                <p><strong>Mashg'ulot davomiyligi:</strong> 60 daqiqa</p>
+                                <p><strong>Guruh hajmi:</strong> 6-8 kishi</p>
+                                <p><strong>Daraja:</strong> Barcha darajalar uchun</p>
+                            </div>
+                        </div>
+                        <button class="btn-text service-toggle">Batafsil <span class="toggle-icon">→</span></button>
+                    </div>
+                </div>
+
+                <!-- Cardio Training -->
+                <div class="service-card" data-service="cardio">
+                    <div class="service-image" style="background-image: url('service-cardio.jpg')"></div>
+                    <div class="service-content">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Kardio mashqlar</h3>
+                        <p class="service-description">Yurak-qon tomir tizimini mustahkamlang va chidamlilikni oshiring
+                        </p>
+                       
+                        <div class="service-details">
+                            <div class="service-features">
+                                <h4>Xizmat imkoniyatlari:</h4>
+                                <ul>
+                                    <li>✓ Yugurish yo'laklari (Treadmill)</li>
+                                    <li>✓ Velotrenazhyorlar va elliptik</li>
+                                    <li>✓ HIIT va interval mashqlar</li>
+                                    <li>✓ Yurak urishi monitoringi</li>
+                                    <li>✓ Kaloriya yonish tahlili</li>
+                                    <li>✓ Energetik musiqiy muhit</li>
+                                </ul>
+                            </div>
+                            <div class="service-info">
+                                <p><strong>Mashg'ulot davomiyligi:</strong> 45-60 daqiqa</p>
+                                <p><strong>Guruh hajmi:</strong> 10-15 kishi</p>
+                                <p><strong>Daraja:</strong> Boshlang'ich va O'rta</p>
+                            </div>
+                        </div>
+                        <button class="btn-text service-toggle">Batafsil <span class="toggle-icon">→</span></button>
+                    </div>
+                </div>
+
+                <!-- Nutrition Plan -->
+                <div class="service-card" data-service="nutrition">
+                    <div class="service-image" style="background-image: url('service-nutrition.jpg')"></div>
+                    <div class="service-content">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Ovqatlanish rejasi</h3>
+                        <p class="service-description">Shaxsiy ovqatlanish dasturlari va professional dietolog
+                            maslahatlari</p>
+                        
+                        <div class="service-details">
+                            <div class="service-features">
+                                <h4>Xizmat imkoniyatlari:</h4>
+                                <ul>
+                                    <li>✓ Shaxsiy ovqatlanish rejasi</li>
+                                    <li>✓ Kaloriya va makronutrient hisoblash</li>
+                                    <li>✓ Haftalik menyu tuzish</li>
+                                    <li>✓ Dietolog bilan konsultatsiya</li>
+                                    <li>✓ Natijalarni kuzatish</li>
+                                    <li>✓ Retseptlar va tavsiyalar</li>
+                                </ul>
+                            </div>
+                            <div class="service-info">
+                                <p><strong>Konsultatsiya:</strong> 2 marta/oy</p>
+                                <p><strong>Reja yangilanishi:</strong> Har 2 haftada</p>
+                                <p><strong>Qo'llab-quvvatlash:</strong> 24/7 onlayn</p>
+                            </div>
+                        </div>
+                        <button class="btn-text service-toggle">Batafsil <span class="toggle-icon">→</span></button>
+                    </div>
+                </div>
+
+                <!-- Group Classes -->
+                <div class="service-card" data-service="group">
+                    <div class="service-image" style="background-image: url('service-group.jpg')"></div>
+                    <div class="service-content">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Guruh mashg'ulotlari</h3>
+                        <p class="service-description">Motivatsiya va jamoaviy ruh bilan turli yo'nalishlarda mashq
+                            qiling</p>
+                        
+                        <div class="service-details">
+                            <div class="service-features">
+                                <h4>Xizmat imkoniyatlari:</h4>
+                                <ul>
+                                    <li>✓ Zumba, Aerobika, Step</li>
+                                    <li>✓ CrossFit va Funktsional mashqlar</li>
+                                    <li>✓ Boks va Jang san'ati</li>
+                                    <li>✓ Spinning (velosiped)</li>
+                                    <li>✓ TRX va Bootcamp</li>
+                                    <li>✓ 20+ turli mashg'ulot turi</li>
+                                </ul>
+                            </div>
+                            <div class="service-info">
+                                <p><strong>Mashg'ulot davomiyligi:</strong> 45-60 daqiqa</p>
+                                <p><strong>Guruh hajmi:</strong> 12-20 kishi</p>
+                                <p><strong>Jadval:</strong> Har kuni 6:00-22:00</p>
+                            </div>
+                        </div>
+                        <button class="btn-text service-toggle">Batafsil <span class="toggle-icon">→</span></button>
+                    </div>
+                </div>
+
+                <!-- Personal Trainer -->
+                <div class="service-card" data-service="personal">
+                    <div class="service-image" style="background-image: url('service-personal.jpg')"></div>
+                    <div class="service-content">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Shaxsiy murabbiy</h3>
+                        <p class="service-description">1-1 shaxsiy mashg'ulotlar va to'liq individual yondashuv</p>
+                       
+                        <div class="service-details">
+                            <div class="service-features">
+                                <h4>Xizmat imkoniyatlari:</h4>
+                                <ul>
+                                    <li>✓ 100% shaxsiy e'tibor</li>
+                                    <li>✓ Maxsus mashg'ulot dasturi</li>
+                                    <li>✓ Moslashuvchan jadval</li>
+                                    <li>✓ Natijalarni batafsil tahlil</li>
+                                    <li>✓ Ovqatlanish bo'yicha maslahat</li>
+                                    <li>✓ Motivatsiya va qo'llab-quvvatlash</li>
+                                </ul>
+                            </div>
+                            <div class="service-info">
+                                <p><strong>Mashg'ulot davomiyligi:</strong> 60-90 daqiqa</p>
+                                <p><strong>Chastota:</strong> 8-12 marta/oy</p>
+                                <p><strong>Murabbiy tanlash:</strong> Bepul</p>
+                            </div>
+                        </div>
+                        <button class="btn-text service-toggle">Batafsil <span class="toggle-icon">→</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers" id="trainers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional <span class="gradient-text">Murabbiylar</span></h2>
+                <p class="section-description">Tajribali va sertifikatlangan mutaxassislar</p>
+            </div>
+            <div class="trainers-grid" id="trainersGridMain">
+                <!-- Trainers will be loaded dynamically from database -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Narxlar va <span class="gradient-text">Tariflar</span></h2>
+                <p class="section-description">O'zingizga mos rejani tanlang</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Boshlang'ich</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">299,000</span>
+                            <span class="price-currency">so'm/oy</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Barcha trenajyorlar</li>
+                        <li>✓ Guruh mashg'ulotlari</li>
+                        <li>✓ Dush va shkafcha</li>
+                        <li>✗ Shaxsiy murabbiy</li>
+                        <li>✗ Ovqatlanish rejasi</li>
+                    </ul>
+                    <button class="btn-outline btn-full">Tanlash</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Mashhur</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Professional</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">499,000</span>
+                            <span class="price-currency">so'm/oy</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Barcha trenajyorlar</li>
+                        <li>✓ Guruh mashg'ulotlari</li>
+                        <li>✓ Dush va shkafcha</li>
+                        <li>✓ 4 ta shaxsiy mashg'ulot</li>
+                        <li>✓ Ovqatlanish rejasi</li>
+                    </ul>
+                    <button class="btn-primary btn-full">Tanlash</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Premium</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">799,000</span>
+                            <span class="price-currency">so'm/oy</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Barcha trenajyorlar</li>
+                        <li>✓ Guruh mashg'ulotlari</li>
+                        <li>✓ Dush va shkafcha</li>
+                        <li>✓ 12 ta shaxsiy mashg'ulot</li>
+                        <li>✓ Ovqatlanish rejasi</li>
+                        <li>✓ Spa & Sauna</li>
+                    </ul>
+                    <button class="btn-outline btn-full">Tanlash</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">Biz bilan <span class="gradient-text">Bog'laning</span></h2>
+                    <p class="section-description">Savollaringiz bormi? Biz yordam berishga tayyormiz!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Manzil</h4>
+                                <p>Toshkent sh., Amir Temur ko'chasi 108</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>+998 90 123 45 67</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@fitpro.uz</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactName" class="form-input" placeholder="Ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" class="form-input" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contactPhone" class="form-input" placeholder="Telefon" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" class="form-input" rows="4" placeholder="Xabar"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="fitpro.png" alt="FitPro Logo" class="logo-image">
+                    </div>
+                    <p class="footer-description">O'zbekistondagi eng yaxshi fitness markazi</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Tezkor havolalar</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Bosh sahifa</a></li>
+                        <li><a href="#services">Xizmatlar</a></li>
+                        <li><a href="#trainers">Murabbiylar</a></li>
+                        <li><a href="#pricing">Narxlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ish vaqti</h4>
+                    <ul class="footer-links">
+                        <li>Dushanba - Juma: 6:00 - 23:00</li>
+                        <li>Shanba - Yakshanba: 8:00 - 22:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FitPro. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLogin">&times;</button>
+            <h2 class="modal-title">Kirish</h2>
+            <form class="modal-form" id="loginForm">
+                <div class="form-group">
+                    <input type="email" id="loginEmail" class="form-input" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="loginPassword" class="form-input" placeholder="Parol" required>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Kirish</button>
+            </form>
+            <p class="modal-footer">Akkauntingiz yo'qmi? <a href="#" id="switchToRegister">Ro'yxatdan o'ting</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeRegister">&times;</button>
+            <h2 class="modal-title">Ro'yxatdan o'tish</h2>
+            <form class="modal-form" id="registerForm">
+                <div class="form-group">
+                    <input type="text" id="registerName" class="form-input" placeholder="Ism" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="registerEmail" class="form-input" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="registerPhone" class="form-input" placeholder="Telefon" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="registerPassword" class="form-input" placeholder="Parol" required>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Ro'yxatdan o'tish</button>
+            </form>
+            <p class="modal-footer">Akkauntingiz bormi? <a href="#" id="switchToLogin">Kirish</a></p>
+        </div>
+    </div>
+
+    <script src="db.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
